@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrainerPlug — 特定商取引法に基づく表記</title>
+<meta name="description" content="TrainerPlug の特定商取引法に基づく表記。">
+<style>
+  :root {
+    --ink: #0b0b0d;
+    --gold: #c9a45c;
+    --gold-dim: #8a7345;
+    --paper: #e8e2d6;
+    --paper-dim: #a89f8d;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+    line-height: 1.9;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 72px 24px 96px;
+  }
+  header { text-align: center; margin-bottom: 8px; }
+  .brand {
+    font-size: 32px;
+    letter-spacing: 0.35em;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .brand-en {
+    font-size: 11px;
+    letter-spacing: 0.5em;
+    color: var(--gold-dim);
+    text-transform: uppercase;
+  }
+  .app-name {
+    text-align: center;
+    color: var(--paper);
+    font-size: 18px;
+    letter-spacing: 0.1em;
+    margin-top: 20px;
+  }
+  .leaf-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 44px 0;
+  }
+  .leaf-divider::before,
+  .leaf-divider::after {
+    content: "";
+    height: 1px;
+    width: 120px;
+    background: linear-gradient(to var(--dir, right), transparent, var(--gold-dim));
+  }
+  .leaf-divider::before { --dir: right; }
+  .leaf-divider::after { --dir: left; }
+  .leaf-divider svg { flex-shrink: 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+  }
+  th, td {
+    text-align: left;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--gold-dim);
+    vertical-align: top;
+  }
+  th {
+    width: 35%;
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+  }
+  td {
+    color: var(--paper);
+    font-size: 15px;
+  }
+  td .note {
+    color: var(--paper-dim);
+    font-size: 13px;
+    margin-top: 4px;
+  }
+  footer {
+    margin-top: 88px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--paper-dim);
+    letter-spacing: 0.08em;
+  }
+  footer .mark { color: var(--gold-dim); letter-spacing: 0.35em; }
+  a { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--gold-dim); }
+  a:hover { border-bottom-color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">うてら</div>
+    <div class="brand-en">uteralab</div>
+  </header>
+
+  <div class="app-name">TrainerPlug — 特定商取引法に基づく表記</div>
+
+  <div class="leaf-divider" aria-hidden="true">
+    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M4 22 C8 12, 14 6, 22 4 C18 14, 12 19, 4 22 Z" stroke="#c9a45c" stroke-width="1.2" fill="none"/>
+      <path d="M6 20 C11 15, 15 11, 20 6" stroke="#c9a45c" stroke-width="0.8"/>
+    </svg>
+  </div>
+
+  <table>
+    <tr><th>販売事業者</th><td>本山 幹人（個人開発者）<div class="note">請求があった場合、遅滞なく開示いたします</div></td></tr>
+    <tr><th>所在地</th><td>請求があった場合、遅滞なく開示いたします</td></tr>
+    <tr><th>連絡先</th><td><a href="mailto:uteralab.app@gmail.com">uteralab.app@gmail.com</a><div class="note">お返事までに数日いただく場合があります</div></td></tr>
+    <tr><th>販売価格</th><td>アプリ内の購入画面および App Store の商品ページに表示された価格<div class="note">消費税を含みます</div></td></tr>
+    <tr><th>支払方法</th><td>Apple の App Store を通じたお支払い（Apple ID に登録された決済手段）</td></tr>
+    <tr><th>支払時期</th><td>購入手続き完了時に課金されます</td></tr>
+    <tr><th>商品の引渡時期</th><td>購入手続き完了後、直ちにご利用いただけます</td></tr>
+    <tr><th>返品・交換</th><td>デジタルコンテンツのため、商品の性質上、返品・交換はできません<div class="note">Apple の返金ポリシーに基づく返金申請は、Apple にお問い合わせください</div></td></tr>
+    <tr><th>動作環境</th><td>iPhone / iOS 26.0 以上</td></tr>
+  </table>
+
+  <footer>
+    <div class="mark">うてら</div>
+    <div>&copy; 2026 uteralab</div>
+  </footer>
+
+</div>
+</body>
+</html>
